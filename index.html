@@ -6,10 +6,9 @@
 
   <!-- =========================================================
        À METTRE À JOUR QUAND VOUS VOULEZ (Ctrl+F pour les trouver)
-       1. Vos photos, dans le dossier images :
-          - salle.jpg : une photo de la salle (en haut de la page) ;
-          - evenement-1.jpg à evenement-5.jpg : vos photos d'événements
-            (partie Photos, qui reste cachée tant qu'il n'y en a aucune).
+       1. Vos photos sont dans le dossier images : salle.jpg (en haut de la page)
+          et soiree.jpg (partie Photos).
+          Pour changer ou ajouter une photo, cherchez « PHOTOS ».
        2. Votre note Google : cherchez « AVIS GOOGLE ».
        ========================================================= -->
 
@@ -263,9 +262,12 @@
     .galerie:has(> figure:nth-child(3):last-child),
     .galerie:has(> figure:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
     .galerie:has(> figure:nth-child(2):last-child) figure { grid-row: span 2; border-radius: var(--arche); }
-    .galerie:has(> figure:only-child) { grid-template-columns: minmax(0, 420px); justify-content: center; }
-    /* Sans aucune photo, la partie Photos ne s'affiche pas */
-    #photos:not(:has(figure)) { display: none; }
+    .galerie:has(> figure:nth-child(2):last-child) { max-width: 880px; margin: 0 auto; }   /* 2 photos : deux fenêtres en arche */
+    .galerie:has(> figure:only-child) { grid-template-columns: minmax(0, 780px); grid-auto-rows: auto; justify-content: center; }
+    .galerie > figure:only-child { grid-row: auto; aspect-ratio: 16 / 11; border-radius: 50% 50% 20px 20px / 26% 26% 20px 20px; }   /* 1 photo : en largeur, arche aplatie */
+    .galerie > figure:only-child img { object-position: 50% 100%; }   /* on garde le bas de la photo (les invités), on rogne un peu le plafond */
+    /* Sans aucune photo, la partie Photos et son lien dans le menu ne s'affichent pas */
+    #photos:not(:has(figure)), body:not(:has(#photos figure)) a[href="#photos"] { display: none; }
 
     /* ---- CONTACT ---- */
     .contact-grille { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; }
@@ -380,6 +382,15 @@
       *, *::before, *::after { transition: none !important; }
     }
   </style>
+
+  <!-- Photo introuvable : on essaie l'autre écriture de son nom, sinon sa case disparaît -->
+  <script>
+    function photoAbsente(img) {
+      var autres = (img.getAttribute('data-autres') || '').split('|').filter(Boolean);
+      if (autres.length) { img.setAttribute('data-autres', autres.slice(1).join('|')); img.src = autres[0]; }
+      else img.parentElement.remove();
+    }
+  </script>
 </head>
 
 <body>
@@ -416,6 +427,7 @@
       <nav id="menu" class="menu" aria-label="Menu principal">
         <a href="#salle">La salle</a>
         <a href="#evenements">Événements</a>
+        <a href="#photos">Photos</a>
         <a href="#contact">Contact</a>
         <a href="#contact" class="bouton">Demander un devis</a>
       </nav>
@@ -443,8 +455,8 @@
         <div class="hero-visuel">
           <div class="arche-photo">
             <div class="repli" aria-hidden="true"><svg class="icone"><use href="#i-arche"/></svg><span>Arcs Café</span></div>
-            <!-- À MODIFIER : mettez une belle photo de votre salle dans le dossier images -->
-            <img src="images/salle.jpg" alt="La salle d'Arcs Café, rue Terme à Lyon 1er, prête pour un événement" width="880" height="1100" fetchpriority="high" onerror="this.remove()">
+            <!-- PHOTOS : la photo du haut est images/salle.jpg -->
+            <img src="images/salle.jpg" alt="La salle d'Arcs Café, rue Terme à Lyon 1er" width="880" height="1100" fetchpriority="high" onerror="this.remove()">
           </div>
         </div>
       </div>
@@ -510,10 +522,9 @@
     </section>
 
     <!-- ---------- PHOTOS DE VOS ÉVÉNEMENTS ----------
-         À MODIFIER : mettez vos photos dans le dossier images, sous les noms
-         evenement-1.jpg à evenement-5.jpg (en minuscules). La 1re s'affiche en arche.
-         Une photo absente disparaît toute seule, et la partie reste cachée
-         tant qu'il n'y a aucune photo. Décrivez chaque photo dans alt="…". -->
+         PHOTOS : elles viennent du dossier images. Pour en ajouter une, copiez une ligne
+         <figure>…</figure> ci-dessous, puis changez le nom du fichier et sa description (alt).
+         La 1re photo s'affiche en arche. Une photo introuvable disparaît toute seule. -->
     <section id="photos" class="photos">
       <div class="conteneur">
         <div class="entete-section centre">
@@ -521,11 +532,7 @@
           <h2 class="titre-section">Retour <em>en images</em></h2>
         </div>
         <div class="galerie">
-          <figure><img src="images/evenement-1.jpg" alt="Un événement dans la salle d'Arcs Café, à Lyon 1er" width="800" height="1000" decoding="async" onerror="this.parentElement.remove()"></figure>
-          <figure><img src="images/evenement-2.jpg" alt="Un événement dans la salle d'Arcs Café, à Lyon 1er" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
-          <figure><img src="images/evenement-3.jpg" alt="Un événement dans la salle d'Arcs Café, à Lyon 1er" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
-          <figure><img src="images/evenement-4.jpg" alt="Un événement dans la salle d'Arcs Café, à Lyon 1er" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
-          <figure><img src="images/evenement-5.jpg" alt="Un événement dans la salle d'Arcs Café, à Lyon 1er" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
+          <figure><img src="images/soiree.jpg" alt="Une soirée dans la salle d'Arcs Café, à Lyon 1er" width="2048" height="1536" decoding="async" fetchpriority="low" onerror="photoAbsente(this)"></figure>
         </div>
       </div>
     </section>
