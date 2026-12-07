@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.votre-site.fr/sitemap.xml
+Sitemap: https://xn--arcscaf-hya.fr/sitemap.xml
