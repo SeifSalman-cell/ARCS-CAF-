@@ -5,22 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- =========================================================
-       À COMPLÉTER AVANT LA MISE EN LIGNE (Ctrl+F pour les trouver)
-       1. Votre téléphone : remplacez partout « 04 00 00 00 00 »
-          et « +33400000000 » par votre vrai numéro.
-       2. Vos horaires : cherchez « HORAIRES » (partie Contact).
-       3. Les mentions légales : cherchez « MENTIONS LÉGALES »
-          (en bas du fichier) et remplacez les [crochets].
-       4. La photo : mettez une photo de votre salle dans
-          images/salle.jpg (sinon un fond décoratif s'affiche).
+       À METTRE À JOUR QUAND VOUS VOULEZ (Ctrl+F pour les trouver)
+       1. Vos photos, dans le dossier images :
+          - salle.jpg : une photo de la salle (en haut de la page) ;
+          - evenement-1.jpg à evenement-5.jpg : vos photos d'événements
+            (partie Photos, qui reste cachée tant qu'il n'y en a aucune).
+       2. Votre note Google : cherchez « AVIS GOOGLE ».
        ========================================================= -->
 
   <!-- =========================================================
        1. RÉFÉRENCEMENT GOOGLE (SEO)
        ========================================================= -->
   <title>Salle à louer à Lyon 1er pour vos événements | Arcs Café</title>
-  <meta name="description" content="Arcs Café, salle à louer au 19 rue Terme à Lyon 1er (Terreaux) : jusqu'à 70 invités, buffet, bar et musique. Anniversaire, séminaire, afterwork, yoga.">
-  <meta name="keywords" content="salle à louer Lyon, salle à louer Lyon 1, location salle Lyon 1er, salle anniversaire Lyon, salle baptême Lyon, salle séminaire Lyon, afterwork Lyon, salle yoga Lyon, privatiser salle Lyon, Terreaux, rue Terme, café Lyon 1, crêpes Lyon, smoothie Lyon, Arcs Café">
+  <meta name="description" content="Arcs Café, salle à louer au 19 rue Terme à Lyon 1er (Terreaux) : jusqu'à 70 personnes, buffet, bar et musique. Anniversaire, séminaire, afterwork, yoga.">
+  <meta name="keywords" content="salle à louer Lyon, salle à louer Lyon 1, location salle Lyon 1er, salle anniversaire Lyon, salle baptême Lyon, salle séminaire Lyon, afterwork Lyon, salle yoga Lyon, privatiser salle Lyon, Terreaux, rue Terme, Arcs Café">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Arcs Café">
   <meta name="theme-color" content="#4a5a3a">
@@ -36,7 +34,7 @@
   <!-- Aperçu quand le lien est partagé (WhatsApp, Facebook, Instagram…) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Arcs Café – Salle à louer au cœur de Lyon 1er">
-  <meta property="og:description" content="Jusqu'à 50 personnes assises ou 70 debout, buffet, bar, musique et espace danse, à deux pas de la place des Terreaux.">
+  <meta property="og:description" content="Salle à louer jusqu'à 70 personnes, avec buffet, bar et musique, à deux pas de la place des Terreaux.">
   <meta property="og:url" content="https://xn--arcscaf-hya.fr/">
   <meta property="og:image" content="https://xn--arcscaf-hya.fr/images/salle.jpg">
   <meta property="og:locale" content="fr_FR">
@@ -45,14 +43,12 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["EventVenue", "CafeOrCoffeeShop"],
+    "@type": ["EventVenue", "LocalBusiness"],
     "name": "Arcs Café",
-    "description": "Salle à louer au cœur de Lyon 1er (Terreaux) pour anniversaires, baptêmes, séminaires, afterworks et cours de yoga : jusqu'à 50 personnes assises ou 70 debout. En journée, café : crêpes, smoothies et plats libanais.",
+    "description": "Salle à louer au cœur de Lyon 1er (Terreaux) pour anniversaires, baptêmes, séminaires, afterworks et cours de yoga, jusqu'à 70 personnes.",
     "url": "https://xn--arcscaf-hya.fr/",
-    "telephone": "+33400000000",
+    "telephone": "+33699549953",
     "image": "https://xn--arcscaf-hya.fr/images/salle.jpg",
-    "priceRange": "€€",
-    "servesCuisine": ["Libanaise", "Crêpes"],
     "maximumAttendeeCapacity": 70,
     "address": {
       "@type": "PostalAddress",
@@ -88,7 +84,7 @@
       --terracotta-fonce: #8f3d20;
       --creme: #fbf5ec;             /* fond clair */
       --sable: #f1e4d0;             /* fond des sections alternées */
-      --olive: #4a5a3a;             /* vert olive (bandeaux, accents) */
+      --olive: #4a5a3a;             /* vert olive (partie Photos) */
       --olive-fonce: #38452b;       /* pied de page */
       --dore: #d9a441;              /* doré (étoiles, arches) */
       --dore-clair: #f0cf8f;        /* doré lisible sur fond vert */
@@ -118,12 +114,11 @@
 
     .lien-evitement { position: absolute; left: -9999px; top: 12px; z-index: 100; background: #fff; padding: 10px 16px; border-radius: 10px; font-weight: 600; }
     .lien-evitement:focus { left: 16px; }
-    .visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
     .conteneur { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
     section { padding: 96px 0; }
     .fond-sable { background: var(--sable); }
-    .fond-motif { background: var(--motif-clair), var(--sable); }
+    .fond-motif { background: var(--motif-clair), var(--creme); }
 
     /* ---- Titres de section ---- */
     .surtitre {
@@ -140,7 +135,6 @@
     .intro { color: var(--texte-doux); font-size: 1.05rem; max-width: 640px; }
     .entete-section { margin-bottom: 52px; }
     .entete-section.centre { text-align: center; }
-    .entete-section.centre .intro { margin: 0 auto; }
 
     /* ---- Boutons et liens ---- */
     .bouton {
@@ -199,11 +193,13 @@
     }
     .accueil .conteneur { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 64px; align-items: center; }
     .accueil h1 { font-size: clamp(2.4rem, 5vw, 3.7rem); margin-bottom: 22px; }
-    .chapo { font-size: 1.12rem; color: var(--texte-doux); max-width: 560px; margin-bottom: 32px; }
+    .chapo { font-size: 1.12rem; color: var(--texte-doux); max-width: 520px; margin-bottom: 32px; }
     .boutons { display: flex; flex-wrap: wrap; gap: 14px; }
     .note-google { display: flex; align-items: center; gap: 12px; margin-top: 30px; color: var(--texte-doux); font-size: 0.95rem; }
     .note-google .etoiles { font-size: 1.15rem; }
     .note-google strong { color: var(--texte); }
+    .note-google a { color: var(--texte); text-decoration: underline; text-underline-offset: 3px; }
+    .note-google a:hover { color: var(--terracotta); }
 
     .hero-visuel { position: relative; width: 100%; max-width: 440px; justify-self: center; }
     .hero-visuel::before {   /* arche dorée décalée derrière la photo */
@@ -219,31 +215,12 @@
     .repli { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; color: var(--creme); }
     .repli .icone { width: 96px; height: 96px; stroke-width: 1.4; color: var(--dore-clair); }
     .repli span { font-family: "Playfair Display", Georgia, serif; font-size: 2rem; font-weight: 700; }
-    .badge {
-      position: absolute; background: #fff; border-radius: 16px; padding: 12px 18px;
-      box-shadow: var(--ombre); font-size: 0.85rem; line-height: 1.35; color: var(--texte-doux);
-    }
-    .badge strong { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 1.6rem; color: var(--terracotta); line-height: 1.1; }
-    .badge-capacite { left: -28px; bottom: 56px; }
-    .badge-note { right: -18px; top: 52px; text-align: center; }
-
-    /* ---- BANDEAU DES POINTS FORTS ---- */
-    .bandeau { background: var(--olive); color: var(--creme); padding: 30px 0; }
-    .bandeau ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-    .bandeau li { display: flex; align-items: center; gap: 14px; }
-    .bandeau .icone { width: 32px; height: 32px; color: var(--dore-clair); stroke-width: 1.6; }
-    .bandeau strong { display: block; font-weight: 600; line-height: 1.4; }
-    .bandeau span { font-size: 0.85rem; opacity: 0.85; }
 
     /* ---- LA SALLE ---- */
     .salle-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-    .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
-    .chiffre {
-      background: #fff; border: 1px solid var(--bord); border-radius: var(--arche);
-      padding: 34px 10px 22px; text-align: center; box-shadow: var(--ombre);
-    }
-    .chiffre strong { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 2.6rem; line-height: 1; color: var(--terracotta); margin-bottom: 8px; }
-    .chiffre span { display: block; font-size: 0.86rem; line-height: 1.4; color: var(--texte-doux); }
+    .salle-visite { margin-top: 24px; }
+    .salle-visite .lien-fleche { color: var(--terracotta-fonce); }   /* plus foncé : lisible sur le fond sable */
+    .salle-visite .lien-fleche:hover { color: var(--texte); }
     .carte-sur-place { background: #fff; border-radius: 24px; padding: 40px; box-shadow: var(--ombre); }
     .carte-sur-place h3 { font-size: 1.45rem; margin-bottom: 22px; }
     .liste-check { list-style: none; display: grid; gap: 14px; }
@@ -265,70 +242,31 @@
     .evenement h3 { font-size: 1.28rem; margin-bottom: 12px; }
     .evenement p { color: var(--texte-doux); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; }
 
-    /* ---- FORMULES ---- */
-    .formules { background: var(--motif-fonce), var(--olive); color: var(--creme); }
-    .formules .surtitre { color: var(--dore-clair); }
-    .formules .titre-section { color: var(--creme); }
-    .formules .titre-section em { color: var(--dore-clair); }
-    .formules .intro { color: rgba(251, 245, 236, 0.85); }
-    .grille-formules { display: grid; grid-template-columns: 1.35fr 1fr; gap: 26px; align-items: stretch; }
-    .formule { position: relative; overflow: hidden; background: #fff; color: var(--texte); border-radius: 24px; padding: 42px; }
-    .formule::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--terracotta), var(--dore)); }
-    .formule-etiquette { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--olive); margin-bottom: 8px; }
-    .formule h3 { font-size: 1.65rem; }
-    .prix { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; margin: 16px 0 26px; padding-bottom: 22px; border-bottom: 1px dashed var(--bord); color: var(--texte-doux); }
-    .prix strong { font-family: "Playfair Display", Georgia, serif; font-size: 3rem; line-height: 1; color: var(--terracotta); }
-    .formule .liste-check { margin-bottom: 30px; }
-    .options { display: flex; flex-direction: column; background: rgba(251, 245, 236, 0.07); border: 1px solid rgba(251, 245, 236, 0.2); border-radius: 24px; padding: 38px 36px; }
-    .options h3 { font-size: 1.4rem; color: var(--creme); margin-bottom: 12px; }
-    .liste-options { list-style: none; }
-    .liste-options li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(251, 245, 236, 0.16); }
-    .liste-options li span:last-child { color: var(--dore-clair); font-weight: 600; white-space: nowrap; }
-    .options p { margin: 22px 0 28px; font-size: 0.93rem; color: rgba(251, 245, 236, 0.85); }
-    .options .bouton { margin-top: auto; align-self: flex-start; background: var(--creme); border-color: var(--creme); color: var(--olive-fonce); }
-    .options .bouton:hover { background: #fff; border-color: #fff; color: var(--terracotta); }
-    .mention-tarifs { margin-top: 28px; text-align: center; font-size: 0.86rem; color: rgba(251, 245, 236, 0.8); }
-
-    /* ---- LE CAFÉ ---- */
-    .grille-cafe { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .plat { background: #fff; border-top: 4px solid var(--dore); border-radius: 20px; padding: 32px 28px; box-shadow: var(--ombre); }
-    .plat .icone { width: 40px; height: 40px; color: var(--terracotta); stroke-width: 1.5; margin-bottom: 14px; }
-    .plat h3 { font-size: 1.3rem; margin-bottom: 8px; }
-    .plat p { color: var(--texte-doux); }
-    .cafe-note { margin-top: 32px; text-align: center; color: var(--texte-doux); }
-    .cafe-note strong { color: var(--terracotta); }
-
-    /* ---- AVIS ---- */
-    .avis-grille { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: center; max-width: 980px; margin: 0 auto; }
-    .note-bloc { background: #fff; border-radius: var(--arche); padding: 56px 30px 40px; text-align: center; box-shadow: var(--ombre); }
-    .grande-note { font-family: "Playfair Display", Georgia, serif; font-size: 4.6rem; font-weight: 700; line-height: 1; color: var(--terracotta); }
-    .note-bloc .etoiles { display: block; font-size: 1.6rem; margin: 10px 0 8px; }
-    .note-detail { margin-bottom: 18px; color: var(--texte-doux); }
-    .note-detail strong { color: var(--texte); }
-    .citation { position: relative; background: #fff; border-radius: 24px; padding: 56px 44px 44px; box-shadow: var(--ombre); }
-    .citation::before {
-      content: "\201C"; position: absolute; top: 6px; left: 30px;
-      font-family: "Playfair Display", Georgia, serif; font-size: 6rem; line-height: 1; color: var(--dore); opacity: 0.4;
+    /* ---- PHOTOS ---- */
+    .photos { background: var(--motif-fonce), var(--olive); color: var(--creme); }
+    .photos .surtitre { color: var(--dore-clair); }
+    .photos .titre-section { color: var(--creme); }
+    .photos .titre-section em { color: var(--dore-clair); }
+    .galerie {
+      display: grid; grid-template-columns: 1.2fr 1fr 1fr;
+      grid-auto-rows: clamp(150px, 20vw, 240px); gap: 16px;
     }
-    .citation blockquote p { font-family: "Playfair Display", Georgia, serif; font-size: 1.65rem; font-style: italic; font-weight: 600; line-height: 1.4; }
-    .citation figcaption { margin-top: 18px; color: var(--olive); font-weight: 600; }
-
-    /* ---- QUESTIONS FRÉQUENTES ---- */
-    .faq-liste { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
-    .faq-liste details { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 0 24px; transition: box-shadow 0.25s; }
-    .faq-liste details[open] { box-shadow: var(--ombre); }
-    .faq-liste summary {
-      display: flex; justify-content: space-between; align-items: center; gap: 16px;
-      padding: 20px 0; cursor: pointer; list-style: none; font-weight: 600; font-size: 1.02rem;
-    }
-    .faq-liste summary::-webkit-details-marker { display: none; }
-    .faq-liste summary::after { content: "+"; font-size: 1.7rem; font-weight: 400; line-height: 1; color: var(--terracotta); transition: transform 0.25s; }
-    .faq-liste details[open] summary::after { transform: rotate(45deg); }
-    .faq-liste details p { padding: 0 0 22px; color: var(--texte-doux); }
+    .galerie figure { overflow: hidden; border-radius: 20px; background: rgba(251, 245, 236, 0.08); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22); }
+    .galerie figure:first-child { grid-row: span 2; border-radius: var(--arche); }   /* la 1re photo en arche */
+    .galerie img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+    .galerie figure:hover img { transform: scale(1.04); }
+    /* Avec moins de 5 photos, la grille se réorganise toute seule */
+    .galerie:has(> figure:nth-child(4):last-child) figure:last-child { grid-column: span 2; }
+    .galerie:has(> figure:nth-child(3):last-child),
+    .galerie:has(> figure:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
+    .galerie:has(> figure:nth-child(2):last-child) figure { grid-row: span 2; border-radius: var(--arche); }
+    .galerie:has(> figure:only-child) { grid-template-columns: minmax(0, 420px); justify-content: center; }
+    /* Sans aucune photo, la partie Photos ne s'affiche pas */
+    #photos:not(:has(figure)) { display: none; }
 
     /* ---- CONTACT ---- */
-    .contact-grille { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start; }
-    .infos-pratiques { display: grid; gap: 22px; }
+    .contact-grille { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; }
+    .infos-pratiques { display: flex; flex-direction: column; gap: 22px; }
     .carte-infos { display: grid; gap: 22px; background: #fff; border-radius: 24px; padding: 32px; box-shadow: var(--ombre); }
     .info { display: flex; align-items: flex-start; gap: 16px; }
     .pastille { width: 44px; height: 44px; border-radius: 50%; background: var(--sable); color: var(--terracotta); display: grid; place-items: center; flex-shrink: 0; }
@@ -337,7 +275,7 @@
     .info p a { color: var(--terracotta); font-weight: 600; }
     .info p a:hover { text-decoration: underline; }
     .info .lien-fleche { margin-top: 4px; font-size: 0.95rem; }
-    .carte-google { display: block; width: 100%; height: 280px; border: 0; border-radius: 24px; background: #e9dcc8; box-shadow: var(--ombre); }
+    .carte-google { display: block; width: 100%; flex: 1 1 280px; min-height: 280px; border: 0; border-radius: 24px; background: #e9dcc8; box-shadow: var(--ombre); }
 
     .formulaire { background: #fff; border-top: 4px solid var(--terracotta); border-radius: 24px; padding: 40px 38px; box-shadow: var(--ombre); }
     .formulaire h3 { font-size: 1.6rem; color: var(--terracotta); margin-bottom: 4px; }
@@ -372,16 +310,11 @@
     .piege { display: none; }
 
     /* ---- PIED DE PAGE ---- */
-    .pied { background: var(--olive-fonce); color: rgba(251, 245, 236, 0.85); padding: 64px 0 28px; font-size: 0.95rem; }
-    .pied-grille { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(251, 245, 236, 0.15); }
-    .pied .logo { color: var(--creme); margin-bottom: 12px; }
-    .pied .logo .icone { color: var(--dore-clair); }
-    .pied p { max-width: 340px; }
-    .pied-note { margin-top: 12px; }
-    .pied h3 { font-family: "Poppins", Arial, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dore-clair); margin-bottom: 14px; }
-    .pied ul { list-style: none; display: grid; gap: 8px; }
-    .pied a:hover, .pied .lien-bouton:hover { color: #fff; text-decoration: underline; }
-    .pied-bas { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 22px; font-size: 0.85rem; }
+    .pied { background: var(--olive-fonce); color: rgba(251, 245, 236, 0.85); padding: 34px 0; font-size: 0.9rem; }
+    .pied .conteneur { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 28px; }
+    .pied .logo { color: var(--creme); font-size: 1.35rem; }
+    .pied .logo .icone { width: 26px; height: 26px; color: var(--dore-clair); }
+    .pied .lien-bouton:hover { color: #fff; }
 
     /* ---- BARRE D'ACTION (téléphone uniquement) ---- */
     .barre-mobile { display: none; }
@@ -411,8 +344,8 @@
       .menu .bouton { margin-top: 18px; padding: 14px 20px; border-bottom: 2px solid var(--terracotta); }
       .accueil .conteneur { grid-template-columns: 1fr; gap: 64px; }
       .hero-visuel { max-width: 380px; }
-      .bandeau ul { grid-template-columns: repeat(2, 1fr); }
-      .salle-grille, .grille-formules, .avis-grille, .contact-grille { grid-template-columns: 1fr; }
+      .salle-grille, .contact-grille { grid-template-columns: 1fr; }
+      .salle-grille { gap: 40px; }
       .grille-evenements { grid-template-columns: repeat(2, 1fr); }
     }
 
@@ -420,14 +353,12 @@
     @media (max-width: 760px) {
       section { padding: 68px 0; }
       .accueil { padding: 40px 0 76px; }
-      .grille-cafe, .pied-grille, .champs-2 { grid-template-columns: 1fr; }
-      .formulaire, .formule, .options, .carte-sur-place, .citation, .carte-infos { padding: 30px 22px; }
-      .citation { padding-top: 52px; }
-      .citation blockquote p { font-size: 1.35rem; }
+      .champs-2 { grid-template-columns: 1fr; }
+      .formulaire, .carte-sur-place, .carte-infos { padding: 30px 22px; }
       .hero-visuel { max-width: 320px; }
       .hero-visuel::before { inset: 16px -12px -16px 12px; }
-      .badge-capacite { left: -10px; bottom: 40px; }
-      .badge-note { right: -8px; top: 36px; }
+      .galerie { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .pied .conteneur { flex-direction: column; text-align: center; }
       .barre-mobile {
         display: grid; grid-template-columns: 1fr 1.5fr; gap: 10px;
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
@@ -439,9 +370,7 @@
       body { padding-bottom: 76px; }
     }
     @media (max-width: 560px) {
-      .grille-evenements, .bandeau ul { grid-template-columns: 1fr; }
-      .chiffres { gap: 10px; }
-      .chiffre strong { font-size: 2.1rem; }
+      .grille-evenements { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -455,21 +384,13 @@
   <!-- Bibliothèque d'icônes (ne pas modifier) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-arche" viewBox="0 0 32 32"><path d="M5 29V15a11 11 0 0 1 22 0v14"/><path d="M11 29V16a5 5 0 0 1 10 0v13"/></symbol>
-    <symbol id="i-groupe" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.1c2.8.4 5 2.8 5 5.9"/></symbol>
-    <symbol id="i-cloche" viewBox="0 0 24 24"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 11V8.5"/><path d="M10 8.5h4"/><path d="M4 21h16"/></symbol>
-    <symbol id="i-musique" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></symbol>
-    <symbol id="i-fauteuil" viewBox="0 0 24 24"><circle cx="10" cy="4.5" r="1.8"/><path d="M10 7.5v6h6l2.5 5.5"/><path d="M10 10.5h5"/><path d="M7.4 11.3a5.5 5.5 0 1 0 7.9 6.4"/></symbol>
     <symbol id="i-gateau" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21v-6.5A1.5 1.5 0 0 1 6.5 13h11a1.5 1.5 0 0 1 1.5 1.5V21"/><path d="M5 16.5c1.2 1 2.3 1 3.5 0s2.3-1 3.5 0 2.3 1 3.5 0 2.3-1 3.5 0"/><path d="M8 13v-3M12 13v-3M16 13v-3"/><path d="M8 6.8c.7-.6.7-1.4 0-2.3-.7.9-.7 1.7 0 2.3zM12 6.8c.7-.6.7-1.4 0-2.3-.7.9-.7 1.7 0 2.3zM16 6.8c.7-.6.7-1.4 0-2.3-.7.9-.7 1.7 0 2.3z"/></symbol>
     <symbol id="i-seminaire" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7 12l3-3 2.5 2.5L17 7"/><path d="M12 15.5V19"/><path d="M8.5 21l3.5-2 3.5 2"/></symbol>
     <symbol id="i-verres" viewBox="0 0 24 24"><path d="M5 3h6v4.5a3 3 0 0 1-6 0V3z"/><path d="M8 10.5V18"/><path d="M5.5 21h5"/><path d="M13 3h6v4.5a3 3 0 0 1-6 0V3z"/><path d="M16 10.5V18"/><path d="M13.5 21h5"/></symbol>
     <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 20c-3.8 0-7.5-1.8-9-4.8 2.9-.6 6 .4 9 2.8 3-2.4 6.1-3.4 9-2.8-1.5 3-5.2 4.8-9 4.8z"/><path d="M12 18c-1.9-1.9-3-4.3-3-6.9 1.2.5 2.3 1.4 3 2.6.7-1.2 1.8-2.1 3-2.6 0 2.6-1.1 5-3 6.9z"/><path d="M12 13.7c-.9-2.6-.9-5.6 0-8.7.9 3.1.9 6.1 0 8.7z"/></symbol>
-    <symbol id="i-crepe" viewBox="0 0 24 24"><ellipse cx="12" cy="15.5" rx="9" ry="3.5"/><path d="M5.5 14.5C7 10.5 9.5 8 12 8s5 2.5 6.5 6.5"/><path d="M9.5 12.2c1.6-.9 3.4-.9 5 0"/></symbol>
-    <symbol id="i-smoothie" viewBox="0 0 24 24"><path d="M6.5 8h11l-1.3 11.7a1.6 1.6 0 0 1-1.6 1.3H9.4a1.6 1.6 0 0 1-1.6-1.3z"/><path d="M5.5 8h13"/><path d="M12.5 8l2-5H18"/><path d="M7.2 13h9.6"/></symbol>
-    <symbol id="i-bol" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8.5 21h7"/><path d="M12 9V5.5"/><path d="M12 7.2c-1.4-1.6-3.2-1.7-4.5-1 .9 1.4 2.6 2 4.5 1zM12 7.2c1.4-1.6 3.2-1.7 4.5-1-.9 1.4-2.6 2-4.5 1z"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-    <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
     <symbol id="i-metro" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10.5h14"/><path d="M9 17l-2 4M15 17l2 4"/><path d="M9 13.8h.01M15 13.8h.01"/></symbol>
     <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   </svg>
@@ -492,9 +413,6 @@
       <nav id="menu" class="menu" aria-label="Menu principal">
         <a href="#salle">La salle</a>
         <a href="#evenements">Événements</a>
-        <a href="#formules">Formules</a>
-        <a href="#cafe">Le café</a>
-        <a href="#avis">Avis</a>
         <a href="#contact">Contact</a>
         <a href="#contact" class="bouton">Demander un devis</a>
       </nav>
@@ -507,16 +425,16 @@
     <section class="accueil" aria-labelledby="titre-accueil">
       <div class="conteneur">
         <div>
-          <p class="surtitre">Lyon 1er · Terreaux · 19 rue Terme</p>
+          <p class="surtitre">Rue Terme · Terreaux</p>
           <!-- Le titre principal : Google lui donne beaucoup d'importance -->
           <h1 id="titre-accueil">Votre salle à louer <em>au cœur de Lyon&nbsp;1er</em></h1>
-          <p class="chapo">Anniversaires, baptêmes, séminaires, afterworks, cours de yoga… Arcs Café accueille jusqu'à 50 personnes assises ou 70 debout, avec buffet, bar, musique et espace danse, à deux pas de la place des Terreaux.</p>
+          <p class="chapo">Pour vos fêtes comme pour vos rendez-vous professionnels, privatisez Arcs Café jusqu'à 70&nbsp;personnes.</p>
           <div class="boutons">
-            <a href="#contact" class="bouton">Demander un devis gratuit</a>
-            <!-- À MODIFIER : votre numéro de téléphone -->
-            <a href="tel:+33400000000" class="bouton bouton-contour"><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
+            <a href="#contact" class="bouton">Demander un devis</a>
+            <a href="tel:+33699549953" class="bouton bouton-contour"><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
           </div>
-          <p class="note-google"><span class="etoiles" aria-hidden="true">★★★★★</span><span><strong>5,0 sur Google</strong> · 49 avis</span></p>
+          <!-- AVIS GOOGLE – À VÉRIFIER : la note et le nombre d'avis de votre fiche Google -->
+          <p class="note-google"><span class="etoiles" aria-hidden="true">★★★★★</span><span><strong>5,0 sur Google</strong> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Arcs+Caf%C3%A9+19+rue+Terme+69001+Lyon" target="_blank" rel="noopener">83 avis</a></span></p>
         </div>
 
         <div class="hero-visuel">
@@ -525,45 +443,28 @@
             <!-- À MODIFIER : mettez une belle photo de votre salle dans le dossier images -->
             <img src="images/salle.jpg" alt="La salle d'Arcs Café, rue Terme à Lyon 1er, prête pour un événement" width="880" height="1100" onerror="this.remove()">
           </div>
-          <p class="badge badge-capacite"><strong>70</strong>invités debout</p>
-          <p class="badge badge-note"><strong>5,0 ★</strong>sur Google</p>
         </div>
       </div>
     </section>
 
-    <!-- ---------- POINTS FORTS ---------- -->
-    <div class="bandeau">
-      <ul class="conteneur">
-        <li><svg class="icone" aria-hidden="true"><use href="#i-groupe"/></svg><p><strong>50 assis · 70 debout</strong><span>Capacité de la salle</span></p></li>
-        <li><svg class="icone" aria-hidden="true"><use href="#i-cloche"/></svg><p><strong>Buffet &amp; bar</strong><span>Salé, sucré, boissons à volonté</span></p></li>
-        <li><svg class="icone" aria-hidden="true"><use href="#i-musique"/></svg><p><strong>Musique &amp; karaoké</strong><span>Avec espace danse</span></p></li>
-        <li><svg class="icone" aria-hidden="true"><use href="#i-fauteuil"/></svg><p><strong>Accessible</strong><span>En fauteuil roulant</span></p></li>
-      </ul>
-    </div>
-
     <!-- ---------- LA SALLE ---------- -->
-    <section id="salle">
+    <section id="salle" class="fond-sable">
       <div class="conteneur salle-grille">
         <div>
           <p class="surtitre">La salle</p>
-          <h2 class="titre-section">Un lieu chaleureux, <em>privatisable</em> en journée comme en soirée</h2>
-          <p class="intro">Au 19 rue Terme, à deux pas de la place des Terreaux, Arcs Café se privatise pour votre groupe. Fête de famille, réunion de travail ou soirée entre amis : on installe la salle selon votre événement, et notre équipe s'occupe du reste.</p>
-          <div class="chiffres">
-            <p class="chiffre"><strong>50</strong><span>personnes assises</span></p>
-            <p class="chiffre"><strong>70</strong><span>personnes debout</span></p>
-            <p class="chiffre"><strong>5,0</strong><span>sur Google, 49&nbsp;avis</span></p>
-          </div>
+          <h2 class="titre-section">Un lieu chaleureux, <em>prêt à vous recevoir</em></h2>
+          <p class="intro">La salle s'installe selon votre événement, et vous pouvez la visiter avant de réserver.</p>
+          <p class="salle-visite"><a href="#contact" class="lien-fleche" data-demande="Visite de la salle">Organiser une visite <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a></p>
         </div>
         <div class="carte-sur-place">
-          <h3>Sur place, tout est prévu</h3>
+          <h3>Tout est prévu sur place</h3>
           <ul class="liste-check">
-            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Buffet salé et sucré, ou buffet libanais sur mesure</span></li>
+            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Buffet salé et sucré, avec options végétariennes</span></li>
             <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Bar, boissons fraîches et chaudes</span></li>
             <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Musique d'ambiance, karaoké et espace danse : votre playlist est la bienvenue</span></li>
-            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Mise en place, service et débarrassage par notre équipe</span></li>
-            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Vaisselle, nappage et serviettes fournis</span></li>
-            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Entrée, places assises et toilettes accessibles en fauteuil roulant</span></li>
-            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Un lieu ouvert à toutes et à tous, LGBTQ+ friendly</span></li>
+            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Mise en place, vaisselle, service et débarrassage</span></li>
+            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Entrée, salle et toilettes accessibles en fauteuil roulant</span></li>
+            <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Ouvert à toutes et à tous, LGBTQ+ friendly</span></li>
           </ul>
         </div>
       </div>
@@ -575,174 +476,53 @@
         <div class="entete-section centre">
           <p class="surtitre">Vos événements</p>
           <h2 class="titre-section">Une salle pour <em>chaque occasion</em></h2>
-          <p class="intro">Fête de famille ou rendez-vous professionnel : nous adaptons la salle, le buffet et l'ambiance à votre événement.</p>
         </div>
         <div class="grille-evenements">
           <article class="evenement" id="anniversaire">
             <div class="medaillon"><svg class="icone" aria-hidden="true"><use href="#i-gateau"/></svg></div>
-            <h3>Anniversaires &amp; fêtes de famille</h3>
-            <p>Anniversaire, baptême, repas de famille ou soirée privée : buffet à volonté, musique, karaoké et espace danse. Vous pouvez apporter votre gâteau.</p>
+            <h3>Fêtes &amp; anniversaires</h3>
+            <p>Baptême, repas de famille ou soirée privée : célébrez entre proches. Vous pouvez apporter votre gâteau.</p>
             <a href="#contact" class="lien-fleche" data-demande="Anniversaire ou fête">Demander un devis <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
           </article>
           <article class="evenement" id="seminaire">
             <div class="medaillon"><svg class="icone" aria-hidden="true"><use href="#i-seminaire"/></svg></div>
-            <h3>Séminaires, réunions &amp; formations</h3>
-            <p>Jusqu'à 50 personnes assises, en plein centre de Lyon. Cafés, thés et buffet sur place pour les pauses et le repas de votre équipe.</p>
+            <h3>Séminaires &amp; réunions</h3>
+            <p>Formation ou journée de travail en équipe : nous servons les pauses café et le repas.</p>
             <a href="#contact" class="lien-fleche" data-demande="Séminaire, réunion ou formation">Demander un devis <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
           </article>
           <article class="evenement" id="afterwork">
             <div class="medaillon"><svg class="icone" aria-hidden="true"><use href="#i-verres"/></svg></div>
             <h3>Afterworks &amp; soirées d'entreprise</h3>
-            <p>Pot de départ, afterwork, fête de fin d'année : jusqu'à 70 personnes debout autour du bar et du buffet.</p>
+            <p>Pot de départ ou fête de fin d'année : retrouvez vos collègues pour trinquer après le travail.</p>
             <a href="#contact" class="lien-fleche" data-demande="Afterwork ou pot d'entreprise">Demander un devis <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
           </article>
           <article class="evenement" id="yoga">
             <div class="medaillon"><svg class="icone" aria-hidden="true"><use href="#i-lotus"/></svg></div>
             <h3>Yoga &amp; bien-être</h3>
-            <p>La salle accueille aussi des cours de yoga, de Qi Gong ou de méditation, en séance ponctuelle ou régulière.</p>
+            <p>La salle accueille aussi des cours de Qi Gong ou de méditation, en séance ponctuelle ou régulière.</p>
             <a href="#contact" class="lien-fleche" data-demande="Cours de yoga ou bien-être">Nous contacter <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ---------- FORMULES ---------- -->
-    <!-- À VÉRIFIER : prix repris de votre devis du 26 novembre 2026 -->
-    <section id="formules" class="formules">
+    <!-- ---------- PHOTOS DE VOS ÉVÉNEMENTS ----------
+         À MODIFIER : mettez vos photos dans le dossier images, sous les noms
+         evenement-1.jpg à evenement-5.jpg (en minuscules). La 1re s'affiche en arche.
+         Une photo absente disparaît toute seule, et la partie reste cachée
+         tant qu'il n'y a aucune photo. Décrivez chaque photo dans alt="…". -->
+    <section id="photos" class="photos">
       <div class="conteneur">
         <div class="entete-section centre">
-          <p class="surtitre">Formules</p>
-          <h2 class="titre-section">Une formule <em>tout compris</em>, au prix clair</h2>
-          <p class="intro">La salle, le buffet, les boissons et le service, pour un prix par invité. Le menu s'adapte à vos envies.</p>
+          <p class="surtitre">Photos</p>
+          <h2 class="titre-section">Retour <em>en images</em></h2>
         </div>
-        <div class="grille-formules">
-          <article class="formule">
-            <p class="formule-etiquette">Fêtes, réceptions, afterworks</p>
-            <h3>Buffet à volonté + boissons illimitées</h3>
-            <p class="prix"><span>à partir de</span> <strong>24&nbsp;€</strong> <span>TTC par personne</span></p>
-            <ul class="liste-check">
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>Privatisation de la salle pendant 4&nbsp;heures</strong></span></li>
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Buffet salé et sucré à volonté : mini-sandwichs, wraps, quiches, pizzas maison, salades, plateau de charcuterie et de fromages, mignardises…</span></li>
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Boissons sans alcool à volonté : sodas, jus, citronnades et thés glacés maison, cafés et thés</span></li>
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Options végétariennes incluses</span></li>
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Mise en place, service, vaisselle et nappage</span></li>
-              <li><span class="puce"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span><span>Musique d'ambiance, avec votre playlist si vous le souhaitez</span></li>
-            </ul>
-            <a href="#contact" class="bouton">Recevoir mon devis</a>
-          </article>
-          <aside class="options" aria-label="Options">
-            <h3>Options à la carte</h3>
-            <ul class="liste-options">
-              <li><span>Bière, vin et prosecco à volonté</span><span>+ 8&nbsp;€ / pers.</span></li>
-              <li><span>Heure supplémentaire</span><span>80&nbsp;€</span></li>
-              <li><span>Buffet libanais sur mesure</span><span>Sur devis</span></li>
-              <li><span>Gâteau d'anniversaire</span><span>Sur devis</span></li>
-            </ul>
-            <p>Thème, régimes particuliers, allergies : le menu se personnalise. Nous pouvons aussi organiser une visite de la salle avant votre réservation.</p>
-            <a href="#contact" class="bouton">Organiser une visite</a>
-          </aside>
-        </div>
-        <p class="mention-tarifs">Tarifs TTC indicatifs. Votre devis est établi sur mesure selon le nombre d'invités, la durée et le menu choisi.</p>
-      </div>
-    </section>
-
-    <!-- ---------- LE CAFÉ ---------- -->
-    <section id="cafe">
-      <div class="conteneur">
-        <div class="entete-section centre">
-          <p class="surtitre">Le café</p>
-          <h2 class="titre-section">En journée, une pause <em>gourmande</em> aux Terreaux</h2>
-          <p class="intro">Hors événements, Arcs Café vous accueille pour une crêpe, un smoothie ou un plat libanais, sur place ou à emporter.</p>
-        </div>
-        <div class="grille-cafe">
-          <article class="plat">
-            <svg class="icone" aria-hidden="true"><use href="#i-crepe"/></svg>
-            <h3>Crêpes</h3>
-            <p>Sucrées ou salées, pour le déjeuner comme pour le goûter.</p>
-          </article>
-          <article class="plat">
-            <svg class="icone" aria-hidden="true"><use href="#i-smoothie"/></svg>
-            <h3>Smoothies &amp; boissons</h3>
-            <p>Smoothies aux fruits frais, cafés, thés et boissons chaudes.</p>
-          </article>
-          <article class="plat">
-            <svg class="icone" aria-hidden="true"><use href="#i-bol"/></svg>
-            <h3>Saveurs libanaises</h3>
-            <p>Mezze, plats chauds et assiettes à partager, préparés maison.</p>
-          </article>
-        </div>
-        <p class="cafe-note"><span class="etoiles" aria-hidden="true">★</span> Nos smoothies et nos crêpes sont <strong>les plus cités dans les avis de nos clients</strong>.</p>
-      </div>
-    </section>
-
-    <!-- ---------- AVIS CLIENTS ---------- -->
-    <section id="avis" class="fond-sable">
-      <div class="conteneur">
-        <div class="entete-section centre">
-          <p class="surtitre">Avis clients</p>
-          <h2 class="titre-section">Ce que disent <em>nos clients</em></h2>
-        </div>
-        <div class="avis-grille">
-          <div class="note-bloc">
-            <p class="grande-note">5,0</p>
-            <p class="etoiles"><span aria-hidden="true">★★★★★</span><span class="visuellement-cache">5 étoiles sur 5</span></p>
-            <p class="note-detail"><strong>49 avis Google</strong><br>dont 48 avis 5 étoiles</p>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Arcs+Caf%C3%A9+19+rue+Terme+69001+Lyon" class="lien-fleche" target="_blank" rel="noopener">Lire les avis sur Google <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
-          </div>
-          <figure class="citation">
-            <blockquote><p>Top pour organiser des événements en comité restreint.</p></blockquote>
-            <figcaption>Avis Google</figcaption>
-          </figure>
-          <!-- Pour ajouter un avis : copiez un VRAI avis de votre fiche Google dans un bloc
-               <figure class="citation">…</figure> comme celui ci-dessus. -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ---------- QUESTIONS FRÉQUENTES ---------- -->
-    <section id="faq">
-      <div class="conteneur">
-        <div class="entete-section centre">
-          <p class="surtitre">Questions fréquentes</p>
-          <h2 class="titre-section">Tout savoir avant <em>de réserver</em></h2>
-        </div>
-        <div class="faq-liste">
-          <details>
-            <summary>Combien de personnes la salle peut-elle accueillir ?</summary>
-            <p>Jusqu'à 50 personnes assises ou 70 personnes debout, en format cocktail.</p>
-          </details>
-          <details>
-            <summary>Quels événements peut-on organiser chez Arcs Café ?</summary>
-            <p>Anniversaires, baptêmes, repas de famille, soirées privées, réunions, séminaires, formations, afterworks et pots d'entreprise. La salle accueille aussi des cours de yoga, de Qi Gong ou de méditation.</p>
-          </details>
-          <details>
-            <summary>Que comprend la formule buffet ?</summary>
-            <p>La formule buffet à volonté + boissons illimitées sans alcool, à partir de 24&nbsp;€ TTC par personne, comprend la privatisation de la salle pendant 4&nbsp;heures, le buffet salé et sucré, les boissons sans alcool, la mise en place, le service, la vaisselle et le nappage. Bière, vin et prosecco à volonté sont en option (+&nbsp;8&nbsp;€ TTC par personne).</p>
-          </details>
-          <details>
-            <summary>Peut-on adapter le menu ?</summary>
-            <p>Oui : thème, options végétariennes, régimes particuliers ou buffet libanais sur mesure. Signalez-nous les allergies au moins 10 jours avant l'événement.</p>
-          </details>
-          <details>
-            <summary>Peut-on apporter son gâteau d'anniversaire ?</summary>
-            <p>Oui, vous pouvez apporter votre gâteau. Nous pouvons aussi vous en proposer un, sur devis.</p>
-          </details>
-          <details>
-            <summary>Y a-t-il de la musique ?</summary>
-            <p>Oui : musique d'ambiance (vous pouvez brancher votre playlist), karaoké et espace danse.</p>
-          </details>
-          <details>
-            <summary>Le lieu est-il accessible en fauteuil roulant ?</summary>
-            <p>Oui : l'entrée, les places assises et les toilettes sont accessibles en fauteuil roulant.</p>
-          </details>
-          <details>
-            <summary>Comment réserver la salle ?</summary>
-            <p>Envoyez-nous la date, le nombre d'invités et le type d'événement avec le formulaire ci-dessous, ou appelez-nous. Nous vous répondons avec un devis sur mesure et pouvons organiser une visite du lieu.</p>
-          </details>
-          <details>
-            <summary>Comment venir ?</summary>
-            <p>Arcs Café se trouve au 19 rue Terme, 69001 Lyon, à 2 minutes à pied de la place des Terreaux. Métro A et C : station Hôtel de Ville – Louis Pradel.</p>
-          </details>
+        <div class="galerie">
+          <figure><img src="images/evenement-1.jpg" alt="Un événement chez Arcs Café" width="800" height="1000" decoding="async" onerror="this.parentElement.remove()"></figure>
+          <figure><img src="images/evenement-2.jpg" alt="Un événement chez Arcs Café" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
+          <figure><img src="images/evenement-3.jpg" alt="Un événement chez Arcs Café" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
+          <figure><img src="images/evenement-4.jpg" alt="Un événement chez Arcs Café" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
+          <figure><img src="images/evenement-5.jpg" alt="Un événement chez Arcs Café" width="800" height="600" decoding="async" onerror="this.parentElement.remove()"></figure>
         </div>
       </div>
     </section>
@@ -762,7 +542,7 @@
                 <span class="pastille"><svg class="icone" aria-hidden="true"><use href="#i-pin"/></svg></span>
                 <div>
                   <h3>Adresse</h3>
-                  <p>19 rue Terme, 69001 Lyon<br>À 2 minutes à pied de la place des Terreaux</p>
+                  <p>19 rue Terme, 69001 Lyon</p>
                   <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Arcs+Caf%C3%A9+19+rue+Terme+69001+Lyon" class="lien-fleche" target="_blank" rel="noopener">Itinéraire <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg></a>
                 </div>
               </div>
@@ -777,18 +557,7 @@
                 <span class="pastille"><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg></span>
                 <div>
                   <h3>Téléphone</h3>
-                  <!-- À MODIFIER : votre numéro de téléphone -->
-                  <p><a href="tel:+33400000000">04 00 00 00 00</a><br>Pour un devis ou une visite de la salle</p>
-                </div>
-              </div>
-              <div class="info">
-                <span class="pastille"><svg class="icone" aria-hidden="true"><use href="#i-horloge"/></svg></span>
-                <div>
-                  <h3>Horaires</h3>
-                  <!-- HORAIRES – À MODIFIER : remplacez la 2e ligne par vos horaires,
-                       par exemple « Café : du lundi au samedi, 9h – 19h ». -->
-                  <p>Salle privatisable en journée comme en soirée, sur réservation.<br>
-                     Horaires du café : <a href="https://www.google.com/maps/search/?api=1&amp;query=Arcs+Caf%C3%A9+19+rue+Terme+69001+Lyon" target="_blank" rel="noopener">voir sur Google</a></p>
+                  <p><a href="tel:+33699549953">06 99 54 99 53</a></p>
                 </div>
               </div>
             </div>
@@ -803,7 +572,7 @@
                liée à votre clé (access_key ci-dessous). Cette adresse n'apparaît pas sur le site. -->
           <form id="formulaire-contact" class="formulaire" action="https://api.web3forms.com/submit" method="POST">
             <h3>Demande de devis</h3>
-            <p class="formulaire-intro">Gratuit et sans engagement. Indiquez la date, le nombre d'invités et le type d'événement : nous revenons vers vous avec une proposition sur mesure.</p>
+            <p class="formulaire-intro">Gratuit et sans engagement.</p>
 
             <input type="hidden" name="access_key" value="a922bba9-640e-4ac5-b945-d035d43be23e">
             <input type="hidden" name="subject" value="Nouvelle demande depuis le site Arcs Café">
@@ -836,6 +605,7 @@
                   <option>Séminaire, réunion ou formation</option>
                   <option>Afterwork ou pot d'entreprise</option>
                   <option>Cours de yoga ou bien-être</option>
+                  <option>Visite de la salle</option>
                   <option>Autre demande ou question</option>
                 </select>
               </div>
@@ -852,7 +622,7 @@
             </div>
             <div class="champ">
               <label for="message">Votre message *</label>
-              <textarea id="message" name="message" rows="5" placeholder="Horaires souhaités, formule, budget, questions…" required></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Heure souhaitée, budget, questions…" required></textarea>
             </div>
 
             <button type="submit" class="bouton">Envoyer ma demande</button>
@@ -868,63 +638,30 @@
   <!-- ---------- PIED DE PAGE ---------- -->
   <footer class="pied">
     <div class="conteneur">
-      <div class="pied-grille">
-        <div>
-          <a href="#" class="logo"><svg class="icone" aria-hidden="true"><use href="#i-arche"/></svg>Arcs Café</a>
-          <p>Salle à louer et café au cœur de Lyon 1er, à deux pas de la place des Terreaux.</p>
-          <p class="pied-note"><span class="etoiles" aria-hidden="true">★★★★★</span> 5,0 sur Google</p>
-        </div>
-        <div>
-          <h3>Nous trouver</h3>
-          <ul>
-            <li>19 rue Terme, 69001 Lyon</li>
-            <!-- À MODIFIER : votre numéro de téléphone -->
-            <li><a href="tel:+33400000000">04 00 00 00 00</a></li>
-            <li><a href="#contact">Demander un devis</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Le site</h3>
-          <ul>
-            <li><a href="#salle">La salle</a></li>
-            <li><a href="#evenements">Vos événements</a></li>
-            <li><a href="#formules">Formules</a></li>
-            <li><a href="#cafe">Le café</a></li>
-            <li><a href="#faq">Questions fréquentes</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="pied-bas">
-        <p>© <span id="annee">2026</span> Arcs Café</p>
-        <p><button type="button" class="lien-bouton" data-ouvrir="fenetre-legal">Mentions légales et confidentialité</button></p>
-      </div>
+      <a href="#" class="logo"><svg class="icone" aria-hidden="true"><use href="#i-arche"/></svg>Arcs Café</a>
+      <p>© <span id="annee">2026</span> Arcs Café · <button type="button" class="lien-bouton" data-ouvrir="fenetre-legal">Mentions légales et confidentialité</button></p>
     </div>
   </footer>
 
   <!-- ---------- BARRE D'ACTION SUR TÉLÉPHONE ---------- -->
   <nav class="barre-mobile" aria-label="Actions rapides">
-    <!-- À MODIFIER : votre numéro de téléphone -->
-    <a href="tel:+33400000000" class="bouton bouton-contour"><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
+    <a href="tel:+33699549953" class="bouton bouton-contour"><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
     <a href="#contact" class="bouton">Demander un devis</a>
   </nav>
 
-  <!-- ---------- MENTIONS LÉGALES – À COMPLÉTER (remplacez les [crochets]) ---------- -->
+  <!-- ---------- MENTIONS LÉGALES ET CONFIDENTIALITÉ ---------- -->
   <dialog id="fenetre-legal" class="fenetre" aria-labelledby="titre-legal">
     <button type="button" class="fenetre-fermer" aria-label="Fermer">×</button>
     <div class="fenetre-contenu">
       <h2 id="titre-legal">Mentions légales</h2>
       <h3>Éditeur du site</h3>
-      <p>Arcs Café – [raison sociale et forme juridique, par ex. SAS …] au capital de [montant] €<br>
+      <p>Arcs Café<br>
          19 rue Terme, 69001 Lyon<br>
-         SIRET : [numéro SIRET]<br>
-         Téléphone : 04 00 00 00 00<br>
-         Directeur de la publication : [prénom et nom]</p>
-      <h3>Hébergement</h3>
-      <p>[Nom de l'hébergeur, adresse et téléphone]</p>
+         Téléphone : 06 99 54 99 53</p>
 
       <h2>Confidentialité</h2>
       <p>Les informations envoyées avec le formulaire (nom, téléphone, e-mail, détails de votre événement) servent uniquement à répondre à votre demande et à établir votre devis. Elles nous sont transmises par e-mail via le service Web3Forms et ne sont jamais revendues ni utilisées à des fins publicitaires. Nous les conservons le temps de traiter votre demande et, si vous réservez, le temps de notre relation commerciale.</p>
-      <p>Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous appelant au 04 00 00 00 00 ou en écrivant au 19 rue Terme, 69001 Lyon. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
+      <p>Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous appelant au 06 99 54 99 53 ou en écrivant au 19 rue Terme, 69001 Lyon. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
       <p>Ce site n'utilise pas de cookie de mesure d'audience. Le plan Google Maps intégré est fourni par Google, qui peut déposer ses propres cookies.</p>
     </div>
   </dialog>
@@ -951,7 +688,7 @@
     menu.querySelectorAll('a').forEach(lien => lien.addEventListener('click', fermerMenu));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') fermerMenu(); });
 
-    // ---- Les liens « Demander un devis » des événements choisissent le type d'événement ----
+    // ---- Les liens « Demander un devis » et « Organiser une visite » choisissent le type de demande ----
     const typeEvenement = document.getElementById('type-evenement');
     document.querySelectorAll('[data-demande]').forEach(lien => {
       lien.addEventListener('click', () => { typeEvenement.value = lien.dataset.demande; });
